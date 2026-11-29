@@ -4,6 +4,7 @@
 
 body{
     width: 100vw;
+    overflow-x: hidden;
 }
 
 header {
@@ -13,7 +14,7 @@ header {
     opacity: 80%;
     border-radius: 20px;
     height: 90px;
-    position: sticky;
+    position: fixed;
     top: 8px;
     left: 25vw;
     width: 50vw;
@@ -43,12 +44,12 @@ header {
   content: "";
   position: absolute;
   left: 0;
-  bottom: -3px;
+  bottom: -5px;
   width: 100%;
   height: 2px;
   background: currentColor;
   transform: scaleX(0);
-  transform-origin: left;
+  transform-origin: bottom;
   transition: transform 0.3s ease;
 }
 
@@ -78,58 +79,29 @@ header {
     font-family: 'BBH Bartle';
     color: rgb(22, 3, 40);
     text-align: center;
-    padding-top: 30vh;
+    padding-top: 20vh;
     font-size: 48px;
 }
 
 .discograpgy1{
     margin-top: -90px;
-    height: 135vh;
+    height: auto;
     background-color:#FFEFD5;
     color:#2E294E ;
 }
 
 .discograpgy1delsi{
-    height: 135vh;
-    background-color:#FFEFD5;
-    color:#2E294E ;
-}
-
-.discograpgy1delsi2{
-    height: 145vh;
-    background-color:#FFEFD5;
-    color:#2E294E ;
-}
-
-.discograpgy1kratsi{
-    height: 115vh;
+    height: auto;
     background-color:#FFEFD5;
     color:#2E294E ;
 }
 
 .discograpgy2{
-    height: 110vh;
+    height: auto;
     background-color:#2E294E;
     color: #FFEFD5;
 }
 
-.discograpgy2delsi{
-    height: 130vh;
-    background-color:#2E294E;
-    color: #FFEFD5;
-}
-
-.discograpgy2delsi2{
-    height: 175vh;
-    background-color:#2E294E;
-    color: #FFEFD5;
-}
-
-.discograpgy2delsi3{
-    height: 155vh;
-    background-color:#2E294E;
-    color: #FFEFD5;
-}
 
 .left{
     justify-content: left;
@@ -142,6 +114,16 @@ header {
     text-align: center;
     padding-top: 10vh;
     font-size: 48px;
+    margin-top: 90px;
+}
+
+.nadpis4{
+    font-family: 'BBH Bartle';
+    text-align: center;
+    padding-top: 10vh;
+    font-size: 48px;
+    padding-top: 120px;
+    padding-bottom: 30px;
 }
 
 .nadpis3{
@@ -154,7 +136,7 @@ header {
 .nadpis2{
     font-family: 'BBH Bartle';
     text-align: left;
-    padding-top: 10vh;
+    padding-top: 60px;
     padding-left: 3vw;
     font-size: 24px;
     width: 30vw;
@@ -181,7 +163,7 @@ header {
 
 .borderlight{
     border-radius: 15%;
-    border: 5px solid #FFEFD5
+    border: 5px solid #FFEFD5;
 }
 
 .text{
@@ -213,4 +195,45 @@ footer {
 
 .padd2{
     padding-top: 120px;
+}
+
+.concert{
+    height: auto;
+    background-color:#2E294E ;
+    color: #FFEFD5;
+}
+
+.tabulka{
+    text-align: center;
+    height: 120vh;
+    width: 80vw;
+    color: #FFEFD5;
+    margin-left: 10vw;
+    font-family: space grotesk;
+    padding-bottom: 30px;
+}
+
+td{
+    border: solid 3px;
+    border-radius: 20px;
+    border-color: #FFEFD5;
+    width: 26.6666666667vw;
+    height: 7vh;
+}
+
+.link{
+    text-decoration: none;
+    color:#FFEFD5 ;
+}
+
+iframe{
+    padding-bottom: 30px;
+}
+
+.shop{
+    background-color:#FFEFD5;
+    height: auto;
+    color: #2E294E;
+    margin-top: -90px;
+    padding-top: 45px;
 }
