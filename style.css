@@ -10,7 +10,7 @@ body{
 header {
     font: BBH bartle;
     background-color:black;
-    color: white;
+    color: ghostwhite;
     opacity: 80%;
     border-radius: 20px;
     height: 90px;
@@ -53,6 +53,23 @@ header {
   transition: transform 0.3s ease;
 }
 
+.underline:hover::after {
+  transform: scaleX(1);
+}
+
+.underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 3px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: bottom;
+  transition: transform 0.3s ease;
+}
+
 .linker{
     font-family: BBH bartle;
     font-size: 22px;
@@ -63,6 +80,13 @@ header {
     color: rgb(22, 3, 40);
     text-decoration: none;
     gap: 20px;
+}
+
+.underline{
+    color: rgb(22, 3, 40);
+    text-decoration: none;
+    display: flex;
+    position: relative;
 }
 
  .heros{
@@ -86,20 +110,20 @@ header {
 .discograpgy1{
     margin-top: -90px;
     height: auto;
-    background-color:#FFEFD5;
+    background-color:ghostwhite;
     color:#2E294E ;
 }
 
 .discograpgy1delsi{
     height: auto;
-    background-color:#FFEFD5;
+    background-color:ghostwhite;
     color:#2E294E ;
 }
 
 .discograpgy2{
     height: auto;
     background-color:#2E294E;
-    color: #FFEFD5;
+    color: ghostwhite;
 }
 
 
@@ -156,14 +180,41 @@ header {
     margin-right: 3vw;;
 }
 
+.img3{
+    width: 25vw;
+    height:auto ;
+}
+
+.img4{
+    width: 40vw;
+    height: auto;
+    margin-top: 4vh;
+    margin-left: 2vw;
+}
+
+.flexx{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    height: auto;
+    width: 90vw;
+    justify-self: center;
+    padding-bottom: 20p;
+}
+
 .borderdark{
     border-radius: 15%;
-    border: 5px solid rgb(22, 3, 40)
+    border: 8px solid rgb(22, 3, 40);
+}
+
+.borderdark2{
+    border-radius: 30px;
+    border: 5px solid rgb(22, 3, 40);
 }
 
 .borderlight{
     border-radius: 15%;
-    border: 5px solid #FFEFD5;
+    border: 5px solid ghostwhite;
 }
 
 .text{
@@ -185,29 +236,36 @@ header {
 
 footer {
   min-height: 90px;
-  background: #0E0F19;
   color: ghostwhite;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: px;
+  background-image: url(vid/ezgif.com-video-to-gif-converter.gif);
+  filter: blur(50%);
+  background-color: black;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .padd2{
     padding-top: 120px;
 }
 
+.padd3{
+    padding-bottom: 20px;
+}
+
 .concert{
     height: auto;
     background-color:#2E294E ;
-    color: #FFEFD5;
+    color: ghostwhite;
 }
 
 .tabulka{
     text-align: center;
     height: 120vh;
     width: 80vw;
-    color: #FFEFD5;
+    color: ghostwhite;
     margin-left: 10vw;
     font-family: space grotesk;
     padding-bottom: 30px;
@@ -216,14 +274,18 @@ footer {
 td{
     border: solid 3px;
     border-radius: 20px;
-    border-color: #FFEFD5;
+    border-color: ghostwhite;
     width: 26.6666666667vw;
     height: 7vh;
 }
 
 .link{
     text-decoration: none;
-    color:#FFEFD5 ;
+    color:ghostwhite ;
+    display: flex;
+    justify-content: center;
+    width: 160px;
+    margin-left: 6vw;
 }
 
 iframe{
@@ -231,9 +293,41 @@ iframe{
 }
 
 .shop{
-    background-color:#FFEFD5;
+    background-color:white;
     height: auto;
     color: #2E294E;
     margin-top: -90px;
     padding-top: 45px;
+    text-decoration: none;
+}
+
+.setlist{
+    padding-bottom: 30px;
+}
+
+.sekce{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 25px;
+    justify-content: space-evenly;
+    text-decoration: none;
+}
+
+.polozka{
+    width: 26.6666666667vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: auto;
+    text-decoration: none;
+    padding-bottom: 15px;
+}
+
+.scale:hover{
+    transform: scale(1.1);
+}
+
+img, h1{
+   transition: all;
+   transition-duration: 0.7s;
 }
