@@ -92,11 +92,31 @@ header {
  .heros{
     height: 100vh;
     width: 100vw;
-    background-image: url('vid/backg.gif');
+    background-image: url('');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     position: static;
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.video-background2{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
 }
 
 .herocontent{
@@ -128,9 +148,10 @@ header {
 
 
 .left{
-    justify-content: left;
     width: 100vw;
     display: flex;
+    padding-left:18vw;
+    gap:20px; 
 }
 
 .nadpis{
@@ -159,25 +180,34 @@ header {
 
 .nadpis2{
     font-family: 'BBH Bartle';
-    text-align: left;
+    text-align: cnter;
     padding-top: 60px;
-    padding-left: 3vw;
     font-size: 24px;
-    width: 30vw;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.nadpis2r{
+    font-family: 'BBH Bartle';
+    text-align: cnter;
+    padding-top: 60px;
+    font-size: 24px;
+    width: 46vw;
+    display: flex;
+    justify-content: center;
 }
 
 .img1{
     width: 200px;
     height: 200px;
     margin-top: 4vh;
-    margin-left: 3vw;;
 }
 
 .img2{
     width: 200px;
     height: 200px;
     margin-top: 4vh;
-    margin-right: 3vw;;
 }
 
 .img3{
@@ -221,13 +251,20 @@ header {
     font-family: 'bebas neue';
     font-size: 21px;
     margin-top: 4vh;
-    margin-left: 3vw;
-    margin-right: 3vw;
+}
+
+.text2{
+    font-family: 'bebas neue';
+    font-size: 21px;
+    margin-top: 4vh;
+    display: flex;
+    justify-content: center;
+    width: 50vw;
 }
 
 .listina{
     font-family: 'bebas neue';
-    width: 30vw;
+    width: 15vw;
 }
 
 .padd{
@@ -245,6 +282,7 @@ footer {
   background-color: black;
   background-repeat: no-repeat;
   background-size: cover;
+  font-family: bebas neue;
 }
 
 .padd2{
@@ -266,7 +304,6 @@ footer {
     height: 120vh;
     width: 80vw;
     color: ghostwhite;
-    margin-left: 10vw;
     font-family: space grotesk;
     padding-bottom: 30px;
 }
@@ -290,6 +327,9 @@ td{
 
 iframe{
     padding-bottom: 30px;
+    padding-top: 45px;
+    height: 25vh;
+    width: 43vw;
 }
 
 .shop{
